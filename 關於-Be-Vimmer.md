@@ -1,4 +1,4 @@
-[Be Vimmer](http://bevimmer.herokuapp.com/) 是一個可定期在 Twitter 上發佈 Vim 指令及相關敘述 (目前已支援[日文](https://twitter.com/be_vimmer_jp)、[英文](https://twitter.com/be_vimmer_en)、[簡體中文](https://twitter.com/be_vimmer_cn)及[繁體中文](https://twitter.com/be_vimmer_tw)) 的應用程式，以於幫助 Vim 初學者。
+[Be Vimmer](http://bevimmer.herokuapp.com/) 是一個可定期在 Twitter 上發佈 Vim 指令及相關敘述 (目前已有[日文](https://twitter.com/be_vimmer_jp)、[英文](https://twitter.com/be_vimmer_en)、[簡體中文](https://twitter.com/be_vimmer_cn)及[繁體中文](https://twitter.com/be_vimmer_tw)) 的應用程式，以於幫助 Vim 初學者。
 
 Vim 文件必須先儲存在資料庫中。(詳見 +db/seeds.rb+ 或 +lib/tasks+)
 
