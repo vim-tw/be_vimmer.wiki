@@ -1,5 +1,3 @@
-# 如何幫助 be_vimmer_tw？
-
 1. 於推特 (Twitter) 上訂閱 @be_vimmer_tw。
 1. 使用引述/引言回覆語意不佳的推文 (tweets)。
 1. 完成！
