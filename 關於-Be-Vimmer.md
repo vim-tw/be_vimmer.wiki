@@ -7,7 +7,7 @@
   網路介面將會顯示 Vim 指令清單及此應用程式相關訊息。
 
 
-## Cron 任務與參數設定
+### Cron 任務與參數設定
 
   下列指令說明：每隔兩小時以日文發佈三則推文。EX 指令每六小時出現一次。
 
@@ -15,6 +15,6 @@
 
   「en」即英文，「cn」表示簡體中文，而「tw」表示繁體中文。
 
-## 如何取得 OAuth token
+### 如何取得 OAuth token
 
   請參考 => https://github.com/jugyo/get-twitter-oauth-token
