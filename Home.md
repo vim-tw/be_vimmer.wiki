@@ -3,7 +3,7 @@ Be Vimmer Taiwan 是由一群熱血的臺灣在地伙伴所組成，其主要工
 # 如何幫助 Be Vimmer Taiwan
 
 1. 於推特 (Twitter) 上訂閱 [@be_vimmer_tw]。
-1. 使用**引述**或**引言回覆**的方式來回覆語意不佳的推文 (tweets)，例如：
+1. 使用**引述** (或**引言回覆**) 的方式來回覆語意不佳的推文 (tweets)，例如：
 
         "@be_vimmer_tw: CTRL- CTRL-G → 轉到 'insertmode' 指定的模式，放棄命令列。 [命令列編輯] #Vim"
         正常應顯示 CTRL-\ CTRL-G。
