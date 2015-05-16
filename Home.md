@@ -1,3 +1,5 @@
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/vim-tw/be_vimmer?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+
 Be Vimmer Taiwan 是由一群熱血的臺灣在地伙伴所組成，其主要工作項目為翻譯 Vim 小技巧及回報 bug。其相關成員常出沒於 [Google Forum](https://groups.google.com/forum/?fromgroups#!forum/vim-taiwan) 和 [Facebook Group](https://www.facebook.com/groups/vim.tw/)。
 
 # 如何幫助 Be Vimmer Taiwan
